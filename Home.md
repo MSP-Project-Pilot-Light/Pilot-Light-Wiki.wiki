@@ -13,6 +13,6 @@
 
 ## 🔗 Quick Access
 - **V1 Architecture:** [View Diagram](link)
-- **AWS 비용 현황:** [View](https://docs.google.com/spreadsheets/d/1Qi8x_yXMg5aYDNSdOzns1fE28amwscP825iVGrGSapE/edit?usp=sharing)
+- **AWS 비용 현황:** [View Google Sheet](https://docs.google.com/spreadsheets/d/1Qi8x_yXMg5aYDNSdOzns1fE28amwscP825iVGrGSapE/edit?usp=sharing)
 - **Monitoring:** [Prometheus Dashboard](link)
-- **Current Issue:** #12 (Critical)
+- **Current Issue:**
