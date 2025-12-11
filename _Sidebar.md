@@ -8,7 +8,7 @@
 
 ## 🏗 Architecture
 - [아키텍처 다이어그램](Architecture-Overview)
-- [결정사항 기록](Architecture-Decision-Records)
+- [Why? 결정사항](Architecture-Decision-Records)
 
 ## 🚨 Operations (Runbooks)
 - [DR 시나리오](Disaster-Recovery-Scenario)
