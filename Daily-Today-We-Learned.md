@@ -1,2 +1,3 @@
 - [[12.11(목) [Draft] 프로젝트 개요 작성]]
+- [[12.11(목) [Draft] Claude 프로젝트 지침 (Project Instructions) 작성]]
 - [[12.11(목) DR test 감 익히기 위한 테스트]]
