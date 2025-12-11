@@ -5,7 +5,7 @@
 ## 📊 Project Status
 | Phase | Status | Assignee |
 | :--- | :--- | :--- |
-| Phase 1: 기획/설계 | ⏱ To do | All |
+| Phase 1: 기획/설계 | 🔄 In Progress | All |
 | Phase 2: 핵심 코어 서비스 구축 | ⏱ To do | All |
 | Phase 3: 고도화 | ⏱ To do | All + Individual |
 | Phase 4: 통합/DR 테스트 | ⏱ To do | All |
