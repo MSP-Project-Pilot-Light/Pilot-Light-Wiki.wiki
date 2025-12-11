@@ -1,8 +1,5 @@
 # Team2
-
-## 📌 대시보드
 - [Home](Home)
-- [로드맵](Roadmap)
 
 ## 🏗 Architecture
 - [아키텍처 다이어그램](Architecture-Overview)
