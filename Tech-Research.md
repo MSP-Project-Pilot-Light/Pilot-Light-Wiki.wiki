@@ -1,3 +1,9 @@
+# DR
+
+# DR Strategy
+
+# Pilot Light
+
 
 # 1) 데이터 동기화 기술 (Data Replication) 
 > Pilot Light에서 'Light'는 데이터베이스를 의미합니다. 가장 중요한 부분입니다.
@@ -29,3 +35,7 @@ EC2 Image Builder 등을 사용하여 소스 코드가 업데이트될 때마다
 AWS Route 53의 Health Check 기능과 Failover Routing Policy 구성 방법.
 
 Active-Passive 구성에서 트래픽이 DR로 넘어가는 시점의 DNS 전파 시간(TTL) 최적화.
+
+
+# Reference
+[AWS Disaster Recovery Book](https://pages.awscloud.com/rs/112-TZM-766/images/AWS_DisasterRecocery_eBook.pdf)
