@@ -5,4 +5,4 @@
 - [[12.12(금) 1차 멘토링 통합 회의록 작성]]
 - [[12.14(일) DR 자동화 관련 AWS 서비스 학습 가이드 작성 (CloudWatch Alarm, EventBridge, Lambda)]]
 - [[12.14(일) DR 자동화 실습 테스트: CloudWatch Alarm → EventBridge → Lambda]]
-- [[12월 15일(월) Github actions 연동]]
+- [[12.15(월) AWS Pilot Light DR 자동화 (GitHub 연동)]]
