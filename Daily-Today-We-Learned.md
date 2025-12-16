@@ -7,4 +7,4 @@
 - [[12.14(일) DR 자동화 실습 테스트: CloudWatch Alarm → EventBridge → Lambda]]
 - [[12.15(월) IaC 기반 DR 자동화 ‐ S3 Terraform 코드 실행 및 EC2 복구]]
 - [[12.15(월) AWS Pilot Light DR 자동화 (GitHub 연동)]]
-- [[12.16(화) GitHub 연동 DR 자동화 (서울 → 런던) - 수정본]]
+- [[12.16(화) GitHub 연동 DR 자동화 (서울 → 런던) ‐ 수정본]]
