@@ -1,4 +1,4 @@
-# 12/17(수) AWS Bedrock & Next.js 챗봇 실습
+# AWS Bedrock & Next.js 챗봇 실습
 
 > **실습일**: 2025-12-17 (수)  
 > **프로젝트**: MSP-Project-Pilot-Light  
