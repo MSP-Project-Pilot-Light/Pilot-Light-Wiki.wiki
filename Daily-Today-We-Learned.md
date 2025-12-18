@@ -9,4 +9,4 @@
 - [[12.15(월) AWS Pilot Light DR 자동화 (GitHub 연동)]]
 - [[12.16(화) GitHub 연동 DR 자동화 (서울 → 런던) ‐ 수정본]]
 - [[12.16(화) 3개 리전 EC2 인스턴스 복구 실습]]
-
+- [[12 17(수) AWS Bedrock & Next.js 챗봇 실습]]
