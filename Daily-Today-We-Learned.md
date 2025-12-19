@@ -13,4 +13,4 @@
 - [[12.17(수) DR 실습 : Route 53 Failover & AWS Backup Cross‐Region Copy]]
 - [[12.18(목) AWS Backup을 활용한 Cross‐Region AMI 복사 (서울 → 캐나다)]]
 - [[12.18(목) Lambda를 활용한 DR EC2 복구 자동화]]
-- [[12.19(금) 실습: Lambda를 활용한 DR EC2 복구 자동화 (서울 ‐ 캐나다)]]
+- [[12.19(금) 실습: Lambda를 활용한 DR EC2 복구 자동화 (서울 ‐  캐나다)]]
