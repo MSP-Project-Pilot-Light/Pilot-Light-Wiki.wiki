@@ -10,4 +10,5 @@
 - [[12.16(화) GitHub 연동 DR 자동화 (서울 → 런던) ‐ 수정본]]
 - [[12.16(화) 3개 리전 EC2 인스턴스 복구 실습]]
 - [[12 17(수) AWS Bedrock & Next.js 챗봇 실습]]
+- [[12.17(수) DR 실습 가이드: Route 53 Failover & AWS Backup Cross-Region Copy]]
 - [[12.18(목) Lambda를 활용한 DR EC2 복구 자동화]]
