@@ -11,4 +11,5 @@
 - [[12.16(화) 3개 리전 EC2 인스턴스 복구 실습]]
 - [[12 17(수) AWS Bedrock & Next.js 챗봇 실습]]
 - [[12.17(수) DR 실습 : Route 53 Failover & AWS Backup Cross‐Region Copy]]
+- [[12.18(목) AWS Backup을 활용한 Cross-Region AMI 복사 (서울 → 캐나다)]]
 - [[12.18(목) Lambda를 활용한 DR EC2 복구 자동화]]
