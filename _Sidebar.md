@@ -13,6 +13,7 @@
 ## 🚨 Operations (Runbooks)
 - [DR 시나리오](Disaster-Recovery-Scenario)
 - [Failover/Failback 가이드](Failover-Manual)
+- [권한 부여 원칙](IAM-Rule)
 - [모니터링](Monitoring-Dashboard)
 
 ## 🛠 Troubleshooting
