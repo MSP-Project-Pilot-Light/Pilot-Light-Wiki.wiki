@@ -12,8 +12,8 @@
 - []
 
 한예빈
-- [AWS Backup Guide (Shared)](AWS Backup Guide)
-- [AWS WAF&Shield Guide (Shared)](AWS WAF&Shield Guide)
+- [AWS Backup Guide (Shared)](AWS-Backup-Guide)
+- [AWS WAF&Shield Guide (Shared)](AWS-WAF-Shield-Guide)
 
 
 # 2차 Cycle 12/29 ~
