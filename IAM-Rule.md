@@ -5,7 +5,7 @@
 # 최소 권한 원칙이란?
 
 
-# IAM Role
+# RBAC (IAM Role)
 
 
 # IAM Policy
