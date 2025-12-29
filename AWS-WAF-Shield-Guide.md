@@ -8,11 +8,11 @@
 
 ## AWS WAF&Shield란?
 
-| WAF | Shield Standard | Shield Advanced | Firewall Manager |
+|  | WAF | Shield Standard | Shield Advanced | Firewall Manager |
 | :--- | :--- | :--- | :--- | :--- |
 | 역할 | 웹 애플리케이션 방화벽 | WAF web access control list를 사용하여 DDoS 공격 최소화 | Shield Standard보다 추가 보호 | 계정과 리소스 전체에서 보안 관리 및 정비 작업 간소화 |
-| 기능 | - 최종 사용자가 애플리케이션에 보내는 웹 요청을 모니터​링, 이에 기반한 액세스 제어 ​\ - SQL Injection 방어 ​- cross-site scripting | - ​무료 ​- AWS 리소스의 L3, L4, L7에서 DDoS 공격에 대한 보호 | - 추가 요금 발생 ​- L7의 DDoS 자동 완 ​화 ​- 고급 이벤트 가시 ​성 ​- Shield 대응팀(SRT)의 전담 지원                                                                       | - 보호 기능을 한 번만 설정하면 새로운 리소스가 추가될 때에도 계정 및 리소스 전반에 걸쳐 WAF와 Shield와 같은 보호 장치 관리                         |
-| 적용 가능한 서비스 | - CloudFront distribution ​- API Gateway REST API ​- ALB ​- Cognito user pool                | - WAF 등의 서비스에 추가 비용 없이 자동으로 포함                | - EC2 instance ​- ELB ​- CloudFront distribution ​- Route53 Hosted zone ​- Global Accelerator ​=> 방문객이 많은 웹사이트 소유, 빈번히 DDoS 공격이 예상되는 경우 구입을 추천 | - WAF ​- Shield Advanced ​- VPC SG, network ACL ​- Network Firewall ​- Route53 Resolver DNS firewall |
+| 기능 | - 최종 사용자가 애플리케이션에 보내는 웹 요청을 모니터​링, 이에 기반한 액세스 제어 ​<br> - SQL Injection 방어 ​<br> ​- cross-site scripting | - ​무료 ​<br> ​- AWS 리소스의 L3, L4, L7에서 DDoS 공격에 대한 보호 | - 추가 요금 발생 ​<br> ​- L7의 DDoS 자동 완화 ​<br> ​- 고급 이벤트 가시​성 ​​<br> - Shield 대응팀(SRT)의 전담 지원                                                                       | - 보호 기능을 한 번만 설정하면 새로운 리소스가 추가될 때에도 계정 및 리소스 전반에 걸쳐 WAF와 Shield와 같은 보호 장치 관리 |
+| 적용 가능한 서비스 | - CloudFront distribution ​​<br> - API Gateway REST API ​<br> ​- ALB ​<br> ​- Cognito user pool | - WAF 등의 서비스에 추가 비용 없이 자동으로 포함 | - EC2 instance ​<br> ​- ELB ​​<br> - CloudFront distribution ​​<br> - Route53 Hosted zone ​<br> ​- Global Accelerator ​​<br> => 방문객이 많은 웹사이트 소유, 빈번히 DDoS 공격이 예상되는 경우 구입을 추천 | - WAF ​​<br> - Shield Advanced ​​<br> - VPC SG, network ACL ​<br> ​- Network Firewall ​<br> ​- Route53 Resolver DNS firewall |
 
 API, SDK, CLI 등에서 관리도 가능하므로 필요 시 다음의 문서 확인: [AWS WAF API Reference](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/08be48d3-b7f7-41d1-b84b-85564a91fcec)
 
