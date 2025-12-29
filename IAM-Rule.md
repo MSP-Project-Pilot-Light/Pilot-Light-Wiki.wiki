@@ -8,7 +8,7 @@
 # RBAC (IAM Role)
 
 
-# IAM Policy
+# 개별 IAM Policy
 
 ## AWS Backup Plan 생성 시 사용
 변경이 필요한 부분
