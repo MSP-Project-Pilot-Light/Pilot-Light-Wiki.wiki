@@ -21,4 +21,4 @@
 
 ## 📝 Archives
 - [Daily TIL](Daily-Today-We-Learned)
-- [요구사항 정의서](Requirements)
+- [요구사항 정의서](https://docs.google.com/spreadsheets/d/1id4EF7dhTYwz0m42td2yZC-Xg1T-5b2V/edit?usp=sharing&ouid=111256677942939592094&rtpof=true&sd=true)
