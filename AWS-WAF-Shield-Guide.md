@@ -9,9 +9,9 @@
 ## AWS WAF&Shield란?
 
 | WAF | Shield Standard | Shield Advanced | Firewall Manager |
-| :--- | :----- | :-------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- |
-| 역할         | 웹 애플리케이션 방화벽                                                                                 | WAF web access control list를 사용하여 DDoS 공격 최소화 | Shield Standard보다 추가 보호                                                                                                                        | 계정과 리소스 전체에서 보안 관리 및 정비 작업 간소화                                                                       |
-| 기능         | - 최종 사용자가 애플리케이션에 보내는 웹 요청을 모니터​링, 이에 기반한 액세스 제어 ​- SQL Injection 방어 ​- cross-site scripting | - ​무료 ​- AWS 리소스의 L3, L4, L7에서 DDoS 공격에 대한 보호 | - 추가 요금 발생 ​- L7의 DDoS 자동 완 ​화 ​- 고급 이벤트 가시 ​성 ​- Shield 대응팀(SRT)의 전담 지원                                                                       | - 보호 기능을 한 번만 설정하면 새로운 리소스가 추가될 때에도 계정 및 리소스 전반에 걸쳐 WAF와 Shield와 같은 보호 장치 관리                         |
+| :--- | :--- | :--- | :--- | :--- |
+| 역할 | 웹 애플리케이션 방화벽 | WAF web access control list를 사용하여 DDoS 공격 최소화 | Shield Standard보다 추가 보호 | 계정과 리소스 전체에서 보안 관리 및 정비 작업 간소화 |
+| 기능 | - 최종 사용자가 애플리케이션에 보내는 웹 요청을 모니터​링, 이에 기반한 액세스 제어 ​\ - SQL Injection 방어 ​- cross-site scripting | - ​무료 ​- AWS 리소스의 L3, L4, L7에서 DDoS 공격에 대한 보호 | - 추가 요금 발생 ​- L7의 DDoS 자동 완 ​화 ​- 고급 이벤트 가시 ​성 ​- Shield 대응팀(SRT)의 전담 지원                                                                       | - 보호 기능을 한 번만 설정하면 새로운 리소스가 추가될 때에도 계정 및 리소스 전반에 걸쳐 WAF와 Shield와 같은 보호 장치 관리                         |
 | 적용 가능한 서비스 | - CloudFront distribution ​- API Gateway REST API ​- ALB ​- Cognito user pool                | - WAF 등의 서비스에 추가 비용 없이 자동으로 포함                | - EC2 instance ​- ELB ​- CloudFront distribution ​- Route53 Hosted zone ​- Global Accelerator ​=> 방문객이 많은 웹사이트 소유, 빈번히 DDoS 공격이 예상되는 경우 구입을 추천 | - WAF ​- Shield Advanced ​- VPC SG, network ACL ​- Network Firewall ​- Route53 Resolver DNS firewall |
 
 API, SDK, CLI 등에서 관리도 가능하므로 필요 시 다음의 문서 확인: [AWS WAF API Reference](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/08be48d3-b7f7-41d1-b84b-85564a91fcec)
@@ -24,7 +24,7 @@ WAF와 Shield의 경우, 클라이언트(멘토님)의 요구사항 중 DDoS 방
 
 Shield 서비스는 Standard와 Advanced로 구분 가능: 현재 프로젝트 구성상 Shield Advanced까지 사용하는 것은 오버스펙이라고 생각되나, 추후 트래픽이 증가한다면 Advanced로 전환 고려 가능
 
-Advanced와 Standard 차이 확인([https://youtu.be/4WhNMbgxKUk?si=4goR-OkjiwoY99de)](https://youtu.be/4WhNMbgxKUk?si=4goR-OkjiwoY99de)
+Advanced와 Standard 차이 확인([https://youtu.be/4WhNMbgxKUk?si=4goR-OkjiwoY99de](https://youtu.be/4WhNMbgxKUk?si=4goR-OkjiwoY99de))
 
 필요 시 Advanced로의 전환 과정 자체는 간단하며 별도 인프라 교체 및 서비스 가동 중단 없음
 
@@ -67,15 +67,13 @@ Firewall Manager를 활용하여 DR 상황에서 리전 간 WAF 동일 적용이
 
 2. 좌측 사이드바의 Protection packs (web ACLs) 클릭
 
-    ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(1).png)
-    [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/51dada68-d465-48d6-be6d-d1558683e4af)
+    ![image](https://github.com/user-attachments/assets/dfe260f0-2a30-4825-8b41-344f140f6465)
 
 3. 하단의 주황색 버튼 Create protection pack (web ACL) 클릭
 
 4. Tell us about your app 설정
 
-    ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(2).png)
-    [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/a605c610-669c-4ddb-b7b5-d604208a6194)
+    ![image](https://github.com/user-attachments/assets/cc4d41ff-2922-4943-8a09-e96286fbdf4b)
 
     1. App category로 `E-commerce & transaction platforms`, `API & intergration services` 선택
 
@@ -105,33 +103,27 @@ Firewall Manager를 활용하여 DR 상황에서 리전 간 WAF 동일 적용이
 
     1. Add resources - Add CloudFront or Amplify resources 클릭
 
-        ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(3).png)
-        [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/e395341b-abe7-413a-871d-fb078487890c)
+        ![image](https://github.com/user-attachments/assets/d623383f-b1fb-4705-9bf9-097749ab1b33)
 
     2. Resources에서 보호하길 원하는 리소스 선택 (CloudFront 혹은 ALB에 연결)
 
-        ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(4).png)
-        [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/586445de-8475-44f9-9852-f2f9ecbb7d15)
+        ![image](https://github.com/user-attachments/assets/4ba90072-e54c-4978-b42b-03add00d07c5)
 
 6. Choose initial protections 설정
 
     1. 비용 및 서비스 최적화를 위해 Build your own pack from all of the protections AWS WAF offers 클릭
 
-        ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(5).png)
-        [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/0ddc6453-963c-4a6c-b556-a944fc8124d0)
+        ![image](https://github.com/user-attachments/assets/8a9f31e6-21bd-4a64-9da3-30fd44b97357)
 
     2. Add rule 클릭 후 AWS-managed rule group 클릭
 
-        ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(6).png)
-        [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/673941ba-2ac6-46c2-a03d-d6eec3fdfbf5)
+        ![image](https://github.com/user-attachments/assets/5846dfdd-a786-43a8-879f-ec4d97562112)
 
-        ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(7).png)
-        [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/71a97e50-41b1-4c52-a53f-0029fa2d00bb)
+        ![image](https://github.com/user-attachments/assets/6a349879-b45e-4426-820f-2fd8c39c8d5a)
 
         1. Amazon IP reputation list 활성화: AWSManagedIPDDoSList를 Block으로 변경
 
-            ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(8).png)
-            [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/3e6effb5-0343-4eca-b205-54b526575bae)
+            ![image](https://github.com/user-attachments/assets/04e88ec3-0858-4951-98f6-4ac34d944783)
 
         2. Bot Control 활성화: Inspection level을 Common으로 설정 / CategorySearchEngine과 CategorySocialMedia를 Count로 설정
 
@@ -147,8 +139,7 @@ Firewall Manager를 활용하여 DR 상황에서 리전 간 WAF 동일 적용이
 
         4. Core rule set 활성화: SizeRestrictions_BODY와 GenericLFI_BODY를 Count로 변경 / Inspection을 Match statement로 변경한 후 아래 이미지와 같이 설정하고 String to match에 챗봇 API 경로 입력(e.g. /api/v1/chatbot)
 
-            ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(9).png)
-            [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/f9eb5ede-1bc5-4555-b8ad-e81ab34f807d)
+            ![image](https://github.com/user-attachments/assets/373f49b5-2487-4754-8194-240f2ebd2497)
 
             - 두 가지 설정 모두 우리 서비스의 AI 챗봇까지 차단하지 않게끔 하기 위한 설정
 
@@ -194,8 +185,7 @@ Firewall Manager를 활용하여 DR 상황에서 리전 간 WAF 동일 적용이
 
     4. 위에서 설정한 순서대로 따라오면 Edit rule order는 조정할 필요 없음
 
-        ![image](./https:/app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/Media/image%20(10).png)
-        [image](https://app.capacities.io/591ed618-527f-418a-8db6-9fcb125ad407/d5563085-e5b5-42bd-b1b9-999b9196b882)
+        ![image](https://github.com/user-attachments/assets/f7b527b0-e4ec-4ec3-ae5f-d77aff63d826)
 
     5. Name은 간단히 test-webACL로 설정
 
