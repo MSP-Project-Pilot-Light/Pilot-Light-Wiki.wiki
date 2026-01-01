@@ -2,7 +2,7 @@
 
 수정자: 한예빈
 
-최소 권한 원칙이란?
+# 최소 권한 원칙이란?
 RBAC (IAM Role)
 개별 IAM Policy
 AWS Backup Plan 생성 시 사용
