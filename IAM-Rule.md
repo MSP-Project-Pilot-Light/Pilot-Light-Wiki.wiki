@@ -1,14 +1,16 @@
 최종 수정일: 25-12-28
-
 수정자: 한예빈
-
 # 최소 권한 원칙이란?
 # RBAC (IAM Role)
-# 개별 IAM Policy
-# AWS Backup Plan 생성 시 사용
-# 변경이 필요한 부분
 
-리전명
+
+# IAM Policy
+# 개별 IAM Policy
+
+## AWS Backup Plan 생성 시 사용
+변경이 필요한 부분
+- 리전명
+```json
 {
     "Version": "2012-10-17",
     "Statement": [
@@ -79,11 +81,12 @@
 }
     ]
 }
-AWS Backup Plan 생성 시 필요한 KMS policy
+```
+## AWS Backup Plan 생성 시 필요한 KMS policy
 변경이 필요한 부분
-
-88행: 사용하는 Secondary Region으로 변경
-18행, 43행, 58행: 유저명 변경
+- 88행: 사용하는 Secondary Region으로 변경
+- 18행, 43행, 58행: 유저명 변경
+```json
 {
   "Id": "key-consolepolicy-3",
   "Version": "2012-10-17",
@@ -191,3 +194,4 @@ AWS Backup Plan 생성 시 필요한 KMS policy
     }
   ]
 }
+```
