@@ -1,7 +1,6 @@
 ## OIDC 인증 Policy Role
 변경이 필요한 부분
-- 88행: 사용하는 Secondary Region으로 변경
-- 18행, 43행, 58행: 유저명 변경
+- 15행: <REPO_NAME> 사용하는 REPO로 변경
 ```json
 {
   "Version": "2012-10-17",
@@ -9,7 +8,7 @@
     {
       "Effect": "Allow",
       "Principal": {
-        "Federated": "arn:aws:iam::<ACCOUNT_ID>:oidc-provider/token.actions.githubusercontent.com"
+        "Federated": "arn:aws:iam::626614672806:oidc-provider/token.actions.githubusercontent.com"
       },
       "Action": "sts:AssumeRoleWithWebIdentity",
       "Condition": {
@@ -17,7 +16,7 @@
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com"
         },
         "StringLike": {
-          "token.actions.githubusercontent.com:sub": "repo:<GITHUB_OWNER>/<REPO_NAME>:*"
+          "token.actions.githubusercontent.com:sub": "repo:MSP-Project-Pilot-Light/<REPO_NAME>:*"
         }
       }
     }
