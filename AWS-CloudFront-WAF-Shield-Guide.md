@@ -1,4 +1,4 @@
-최종 수정일: 25-12-28
+최종 수정일: 26-01-03
 
 수정자: 한예빈
 
@@ -60,6 +60,44 @@ Firewall Manager를 활용하여 DR 상황에서 리전 간 WAF 동일 적용이
 
 
 # 구성 프로세스
+
+### CloudFront) Distribution
+
+1. Choose a plan 단계에서 Pay-as-you-go 선택
+
+    - Free 플랜을 선택할 수 있는 CloudFront 개수 제한이 있으며, 구독제 플랜이기 때문에 한 달이 지나야 삭제 가능
+
+2. Get started 단계에서 Distribution options 입력
+
+    | Distribution name | (임의의 이름) |
+    | :----- | :-------- |
+    | Distribution type | Single website or app |
+    | Domain            | pilotlight-test.click |
+    | Add a subdomain   | www |
+
+3. Specify origin 설정
+
+    | Origin type                   | Elastic Load Balancer                                         |
+    | :---------------------------- | :------------------------------------------------------------ |
+    | Elastic Load Balancing origin | (Browse load balancers - Region: Seoul - 프로젝트에서 사용 중인 ALB 선택) |
+    | Customize origin settings     |                                                               |
+    | Protocol                      | HTTP only                                                     |
+    | Customize cache settins       |                                                               |
+    | Viewer protocol policy        | HTTP and HTTPS                                                |
+
+4. EC2) ALB Security groups의 인바운드 설정 변경
+
+    | Type   | HTTP (80)                |
+    | :----- | :--------------- ------- |
+    | Source | cloudfront.origin-facing |
+
+5. Enable security - Do not enable security protections 선택
+
+    - 하단에서 WAF 생성 후 부착 필요
+
+6. Create distribution
+
+
 
 ### WAF) Protection packs (web ACLs)
 
