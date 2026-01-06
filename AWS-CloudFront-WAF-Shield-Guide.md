@@ -87,8 +87,8 @@ Firewall Manager를 활용하여 DR 상황에서 리전 간 WAF 동일 적용이
 
 4. EC2) ALB Security groups의 인바운드 설정 변경
 
-    | Type   | HTTP (80)                |
-    | :----- | :--------------- ------- |
+    | Type | HTTP (80) |
+    | :----- | :-------- |
     | Source | cloudfront.origin-facing |
 
 5. Enable security - Do not enable security protections 선택
@@ -96,6 +96,51 @@ Firewall Manager를 활용하여 DR 상황에서 리전 간 WAF 동일 적용이
     - 하단에서 WAF 생성 후 부착 필요
 
 6. Create distribution
+
+
+### CloudFront) Origins + Behaviors + Error Pages
+
+1. Create origin 클릭
+
+    | Origin domain       | (DR Region ALB) |
+    | :------------------ | :-------------- |
+    | Name                | (임의 지정)         |
+    | Additional settings |                 |
+    | Connection attempts | 1               |
+    | Connection timeout  | 5               |
+    | Response timeout    | 30              |
+    | Keep-alive timeout  | 60              |
+
+2. Create origin group
+
+    | Origins           | (Add를 클릭하여 Main Region과 DR Region의 ALB 모두 선택) ​*이때, Main Region의 ALB 먼저 선택해야 Main을 Primary로 지정 가능 |
+    | :---------------- | :------------------------------------------------------------------------------------------------ |
+    | Name              | (임의 지정)                                                                                           |
+    | Failover criteria | 500, 502, 503, 504 체크                                                                             |
+
+3. [점검] 각 리전의 ALB Idle Timeout 시간 체크
+
+    유휴 제한 시간이 CloudFront의 Response Timeout보다 같거나 길어야 하므로 30초 이상인지 확인 필요
+
+4. 실제 트래픽이 origin group을 사용하도록 Behavior 설정 수정
+
+    Default 경로 Edit
+
+    | Origin and origin groups       | (위에서 생성한 origin group으로 지정)                       |
+    | :----------------------------- | :------------------------------------------------ |
+    | Compress objects automatically | Yes                                               |
+    | Viewer protocol policy         | Redirect HTTP to HTTPS                            |
+    | Allowed HTTP methods           | GET, HEAD, OPTIONS, PUT, POST, PATCH, DELETE      |
+    | Cache policy                   | CachingDisabled                                   |
+    | Additional settings            |                                                   |
+    | Enable real-time logs          | No  ​*실시간 로그 확인을 하면 좋겠지만, Logs 붙이려면 Kinesis 연결 필요 |
+
+5. Error Pages 탭 - Create error page response
+
+    | HTTP error code            | 502: Bad Gateway |
+    | :------------------------- | :--------------- |
+    | Error caching minimum TTL  | 0                |
+    | Customize error reponse    | No               |
 
 
 
